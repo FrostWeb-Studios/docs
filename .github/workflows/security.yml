@@ -22,4 +22,4 @@ jobs:
   secret-scan:
     permissions:
       contents: read
-    uses: FrostWeb-Studios/.github/.github/workflows/reusable-gitleaks.yml@978455dce6b6771d178b654db0d318db9c03b59d # v1
+    uses: FrostWeb-Studios/.github/.github/workflows/reusable-gitleaks.yml@6cbee0c102d4db735e39e332337133dcbe23b0aa # v1
